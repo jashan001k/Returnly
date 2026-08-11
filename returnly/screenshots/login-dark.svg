@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="800" viewBox="0 0 1280 800">
+  <defs>
+    <linearGradient id="bgd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/><stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="brandd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/><stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bgd)"/>
+  <circle cx="150" cy="150" r="220" fill="#4f46e5" opacity="0.15"/>
+  <circle cx="1150" cy="700" r="240" fill="#06b6d4" opacity="0.15"/>
+
+  <g transform="translate(440,190)">
+    <rect width="400" height="440" rx="24" fill="#0f172a" opacity="0.7" stroke="#334155"/>
+    <rect x="164" y="36" width="72" height="72" rx="18" fill="url(#brandd)"/>
+    <text x="200" y="82" text-anchor="middle" font-family="Arial" font-size="30" font-weight="800" fill="#fff">R</text>
+    <text x="200" y="150" text-anchor="middle" font-family="Arial" font-size="22" font-weight="800" fill="#fff">Welcome back</text>
+    <text x="200" y="174" text-anchor="middle" font-family="Arial" font-size="13" fill="#94a3b8">Sign in to manage your warranties</text>
+
+    <rect x="40" y="204" width="320" height="46" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="56" y="232" font-family="Arial" font-size="13" fill="#64748b">jane.doe@example.com</text>
+
+    <rect x="40" y="266" width="320" height="46" rx="12" fill="#1e293b" stroke="#334155"/>
+    <text x="56" y="294" font-family="Arial" font-size="13" fill="#64748b">&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;&#8226;</text>
+
+    <rect x="40" y="330" width="320" height="48" rx="14" fill="url(#brandd)"/>
+    <text x="200" y="360" text-anchor="middle" font-family="Arial" font-size="14" font-weight="700" fill="#fff">Sign In</text>
+
+    <text x="200" y="410" text-anchor="middle" font-family="Arial" font-size="12" fill="#64748b">Don't have an account? Create one</text>
+  </g>
+</svg>
